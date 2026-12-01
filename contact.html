@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | RM Engineering</title>
+<meta name="description" content="RM Engineering, Coimbatore: sheet metal, heavy fabrication and VMC machining.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><img class="logo" src="images/logo.png" alt="RM Engineering logo"></a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.menu').classList.toggle('open')">&#9776;</button>
+    <nav class="menu">
+      <a href="index.html" >Home</a>
+      <a href="products.html" >Products &amp; Services</a>
+      <a href="about.html" >About Us</a>
+      <a href="photos.html" >Photos</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="page-title"><div class="container"><h1>Contact Us</h1></div></div>
+<section><div class="container"><div class="grid two">
+  <div>
+    <h2>Get in Touch</h2>
+    <p><strong>Address:</strong><br>RM Engineering, S.F Om Shakthi Nagar,<br>No 137/1A2B, Chinnavedampatti, Ganapathy,<br>Coimbatore, Tamil Nadu - 641049</p>
+    <p><strong>Phone:</strong> <a href="tel:+919791900459">+91 97919 00459</a></p>
+    <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=RM+Engineering+Chinnavedampatti+Coimbatore" target="_blank" rel="noopener">Get Directions</a></p>
+  </div>
+  <div>
+    <h2>Send an Enquiry</h2>
+    <form onsubmit="event.preventDefault();var f=this;var t='Name: '+f.name.value+'%0APhone: '+f.phone.value+'%0AMessage: '+f.message.value;window.open('https://wa.me/919791900459?text='+t,'_blank');">
+      <div><label for="name">Your name</label><input id="name" name="name" required></div>
+      <div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required></div>
+      <div><label for="message">Your requirement</label><textarea id="message" name="message" rows="5" required></textarea></div>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+    </form>
+  </div>
+</div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container foot">
+    <div><h3>RM Engineering</h3><p>Specialist in sheet metal &amp; heavy fabrication.</p></div>
+    <div><h3>Address</h3><p>S.F Om Shakthi Nagar, No 137/1A2B, Chinnavedampatti, Ganapathy, Coimbatore, Tamil Nadu - 641049</p></div>
+    <div><h3>Phone</h3><p><a href="tel:+919791900459">+91 97919 00459</a></p></div>
+  </div>
+  <p class="copy">&copy; 2026 RM Engineering. All rights reserved.</p>
+</footer>
+</body>
+</html>
